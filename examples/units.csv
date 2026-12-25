@@ -1,0 +1,5 @@
+unit_id,tenant,phone,monthly_rent,service_charge,utilities_due,advance_paid,agreement_start,previous_rent,previous_increase_date,last_increase_date,current_month_paid,receipt_given,paid_on,due_day,notice_date,move_out_date,damage_deduction,deduction_note,unpaid_bills_at_moveout,advance_refunded
+A-1,Fictional Tenant One,01700000001,20000,2000,0,60000,2025-01-01,18000,2025-01-01,2026-07-01,22000,no,2026-12-05,10,,,,,,
+A-2,Fictional Tenant Two,01700000002,15000,1500,800,15000,2024-06-01,15000,,,10000,yes,2026-12-12,10,,,,,,
+A-3,Fictional Tenant Three,01700000003,25000,3000,0,50000,2024-01-01,25000,,,0,, ,10,2026-10-20,2026-11-15,5000,,1200,0
+A-4,Fictional Tenant Four,01700000004,18000,1800,0,18000,2024-03-01,18000,,,19800,yes,2026-12-03,10,,,,,,
