@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "basha-bhara-guard"
+version = "0.1.0"
+description = "Offline Bangladesh tenancy ledger audit: advance cap, receipts, rent timing, notice and advance refunds (EN/BN)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+basha-bhara-guard = "basha_bhara_guard.cli:main"
+
+[tool.setuptools]
+packages = ["basha_bhara_guard"]
